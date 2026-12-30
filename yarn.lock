@@ -2395,9 +2395,9 @@ http-proxy-agent@^9.0.0:
     proxy-agent-negotiate "1.1.0"
 
 https-proxy-agent@^9.0.0:
-  version "9.1.1"
-  resolved "https://registry.yarnpkg.com/https-proxy-agent/-/https-proxy-agent-9.1.1.tgz#f7a5e43d80879e38bfe847cf00a5243603f2c91f"
-  integrity sha512-igOoinoVsf0R90H1SLF8wGERwPU316wY84YtLle2F1qJWt+syUowbhM2mEfuum0mrkKjhmv8Z0Nr9QWtXAyh+Q==
+  version "9.1.2"
+  resolved "https://registry.yarnpkg.com/https-proxy-agent/-/https-proxy-agent-9.1.2.tgz#223fb3be06eee71155d380b9339f987796d7dcdf"
+  integrity sha512-cYk565KB7W670JX2z21B5gMFQv7I01Rhv5yY6RcZSY6Zbv/D0mLkFKuB2meQw0yDfZdQyQLPZWRhgstUmhICPw==
   dependencies:
     agent-base "9.0.1"
     debug "^4.3.4"
